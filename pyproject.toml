@@ -1,0 +1,15 @@
+[project]
+name = "tp3"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "vfairon", email = "vfairon@gmail.com" }
+]
+requires-python = ">=3.13"
+dependencies = [
+    "pandas>=3.1.1",
+]
+
+[tool.uv]
+package = false
